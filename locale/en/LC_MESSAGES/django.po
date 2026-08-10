@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"POT-Creation-Date: 2026-06-13 15:18+0600\n"
+"PO-Revision-Date: 2026-06-13 15:18+0600\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Активно"
+msgstr "Active"
+
+msgid "Неактивно"
+msgstr "Inactive"
+
+msgid "Продано"
+msgstr "Sold"
+
+msgid "Новое"
+msgstr "New"
+
+msgid "Б/У"
+msgstr "Used"
+
+msgid "Объявление"
+msgstr "Advertisement"
+
+msgid "Объявления"
+msgstr "Advertisements"
+
+msgid "Фото объявления"
+msgstr "Ad photo"
+
+msgid "Фото объявлений"
+msgstr "Ad photos"
+
+msgid "Категория"
+msgstr "Category"
+
+msgid "Категории"
+msgstr "Categories"
+
+msgid "Подкатегория"
+msgstr "Subcategory"
+
+msgid "Подкатегории"
+msgstr "Subcategories"
+
+msgid "Станция метро"
+msgstr "Metro station"
+
+msgid "Станции метро"
+msgstr "Metro stations"
+
+msgid "Соцсеть"
+msgstr "Social network"
+
+msgid "Соцсети"
+msgstr "Social networks"

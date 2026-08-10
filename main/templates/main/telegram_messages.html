@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Telegram Messages</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+            background: #f5f5f5;
+        }
+
+        .message {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+        }
+
+        pre {
+            background: #222;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Telegram Messages</h1>
+
+{% for msg in messages %}
+
+<div class="message">
+
+    <h3>
+        ID: {{ msg.id }}
+    </h3>
+
+    <p>
+        Username: <b>{{ msg.username }}</b>
+    </p>
+
+    <p>
+        Message: {{ msg.text }}
+    </p>
+
+    <p>
+        Chat ID: {{ msg.chat_id }}
+    </p>
+
+
+    <h4>JSON:</h4>
+
+<pre>
+{
+    "id": {{ msg.id }},
+    "chat_id": {{ msg.chat_id }},
+    "username": "{{ msg.username }}",
+    "text": "{{ msg.text }}"
+}
+</pre>
+
+
+</div>
+
+{% empty %}
+
+<p>Сообщений нет</p>
+
+{% endfor %}
+
+</body>
+</html>
