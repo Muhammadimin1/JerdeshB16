@@ -22,6 +22,7 @@ INSTALLED_APPS = [
     'apps.metro',
     'apps.social',
     'apps.ad',
+    "drf_yasg",
 ]
 
 MIDDLEWARE = [
